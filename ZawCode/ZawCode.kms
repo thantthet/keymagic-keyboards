@@ -10,7 +10,7 @@
 @SMART_BACKSPACE = "true"
 */
 
-$nbsp = U200A
+$nbsp = U200C
 
 $kinzi = U1004 + U103A + U1039
 
