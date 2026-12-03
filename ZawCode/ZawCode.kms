@@ -2,7 +2,7 @@
 @NAME = "ဇော်ကုဒ်"
 @FONTFAMILY = "TharLon"
 @DESCRIPTION = "A Unicode Keyboard Layout that can be type the same sequence just like normal ZawGyi layout but the output is Unicode."
-@ICON = "Zawgyi.png"
+@ICON = "ZawCode.png"
 @HOTKEY = "CTRL + SHIFT + Z"
 @TRACK_CAPSLOCK = "false"
 @EAT_KEYS = "true"
