@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "commit": "ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385",
+  "commit": "abcf9c900d1645a89861067bd33383851a66935e",
   "languages": {
     "my": {
       "en": "Burmese",
@@ -51,7 +51,7 @@
       "author": "Myanmar Computer Federation (MCF)",
       "official": false,
       "file": "Pyidaungsu/Pyidaungsu MM.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Pyidaungsu/Pyidaungsu%20MM.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/Pyidaungsu/Pyidaungsu%20MM.km2",
       "size": 6120,
       "sha256": "f51730f2923a5bdfbdebbba402253fe82db2754bec539f60595caab7ef8a28ec",
       "km2_version": "1.4",
@@ -65,10 +65,10 @@
       "languages": [
         "my"
       ],
-      "author": "Thant Thet Khin Zaw",
+      "author": "TTKZ",
       "official": false,
       "file": "MyanSan/MyanSan.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/MyanSan/MyanSan.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/MyanSan/MyanSan.km2",
       "size": 2892,
       "sha256": "d493752a2939109f48030ab7e450d16b393ba89a8a770d39447094f3c4751c6e",
       "km2_version": "1.5",
@@ -82,10 +82,10 @@
       "languages": [
         "my"
       ],
-      "author": "Thant Thet Khin Zaw",
+      "author": "TTKZ",
       "official": true,
       "file": "ZawCode/ZawCode.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/ZawCode/ZawCode.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/ZawCode/ZawCode.km2",
       "size": 24323,
       "sha256": "08104c9d322c9e2e721ad9cea12d3845979c3c1a1314c41c759a6e74ed821e0e",
       "km2_version": "1.5",
@@ -99,10 +99,10 @@
       "languages": [
         "my"
       ],
-      "author": "Thant Thet Khin Zaw",
+      "author": "TTKZ",
       "official": false,
       "file": "Myanmar3/Myanmar3.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Myanmar3/Myanmar3.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/Myanmar3/Myanmar3.km2",
       "size": 2184,
       "sha256": "3b6b226ac1b4296e2adcef9bb1341a4b410a3efb73f50e1eb5a227cb5227dd73",
       "km2_version": "1.5",
@@ -116,10 +116,10 @@
       "languages": [
         "my"
       ],
-      "author": "Thant Thet Khin Zaw",
+      "author": "TTKZ",
       "official": false,
       "file": "Parabaik/Parabaik.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Parabaik/Parabaik.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/Parabaik/Parabaik.km2",
       "size": 4871,
       "sha256": "3d628fa4f50df559ed1d460d950e8166078c0bafaf06b8c28f1cc194dddb4804",
       "km2_version": "1.5",
@@ -133,10 +133,10 @@
       "languages": [
         "my"
       ],
-      "author": "Thant Thet Khin Zaw",
+      "author": "TTKZ",
       "official": false,
       "file": "Zawgyi/Zawgyi L.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Zawgyi/Zawgyi%20L.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/Zawgyi/Zawgyi%20L.km2",
       "size": 8436,
       "sha256": "4f67c66fccecc2597269e068f964d633bc2bc173621b537d8db8d7e135d951e3",
       "km2_version": "1.5",
@@ -153,7 +153,7 @@
       "author": "Ayar",
       "official": false,
       "file": "Ayar/Ayar-Phonetic.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Ayar/Ayar-Phonetic.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/Ayar/Ayar-Phonetic.km2",
       "size": 3948,
       "sha256": "d77ac289975c0fee82fcba5b18e5aea5ac92f4f61222df0c33c8d4d251d80ef8",
       "km2_version": "1.4"
@@ -169,7 +169,7 @@
       "author": "myWin",
       "official": false,
       "file": "myWin/myWin.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/myWin/myWin.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/myWin/myWin.km2",
       "size": 7338,
       "sha256": "c0fafaf4d3e3b35ce4a0288cbd27b9a82261111aaef97ffe580ce05a0a5bc6b3",
       "km2_version": "1.4",
@@ -187,7 +187,7 @@
       "author": "Pn Daza",
       "official": false,
       "file": "MyanCode-San/MyanCode-San.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/MyanCode-San/MyanCode-San.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/MyanCode-San/MyanCode-San.km2",
       "size": 5001,
       "sha256": "e7e87f67f2fe6a168f72f6da3c3fdba7326d19bcccb7f97eb2eb57d9afbbf6b8",
       "km2_version": "1.5",
@@ -204,7 +204,7 @@
       "author": "SIIT",
       "official": false,
       "file": "Ours/Shan Standard 2025.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Ours/Shan%20Standard%202025.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/Ours/Shan%20Standard%202025.km2",
       "size": 8912,
       "sha256": "2f060da3e79ec201f53577caefa1351fdf3124e288a57d90e34334c97e3d1e48",
       "km2_version": "1.5"
@@ -220,7 +220,7 @@
       "author": "Ours Uni Team",
       "official": false,
       "file": "Ours/OU-Shan 2025.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Ours/OU-Shan%202025.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/Ours/OU-Shan%202025.km2",
       "size": 8984,
       "sha256": "84af269e4c342c67370518793251d2771a753b76d143eb07add19fb36cdcae86",
       "km2_version": "1.5"
@@ -233,10 +233,10 @@
       "languages": [
         "shn"
       ],
-      "author": "Sai Sai and Thant Thet Khin Zaw",
+      "author": "Sai Sai and TTKZ",
       "official": false,
       "file": "PangLong/PangLongShan.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/PangLong/PangLongShan.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/PangLong/PangLongShan.km2",
       "size": 5968,
       "sha256": "55c3bd8787f30b61f26039d200b47dbba8f64bc64a5528d5ee37f614a95b198d",
       "km2_version": "1.5",
@@ -253,7 +253,7 @@
       "author": "Zawgyi Tai",
       "official": false,
       "file": "ZawgyiTai/ZawGyi Tai.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/ZawgyiTai/ZawGyi%20Tai.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/ZawgyiTai/ZawGyi%20Tai.km2",
       "size": 1869,
       "sha256": "b888e447591b93857f1fe4bc2a822a89405bb8716c37b0e5e0283330dd4fe898",
       "km2_version": "1.5"
@@ -269,7 +269,7 @@
       "author": "Tala Chan",
       "official": false,
       "file": "Mon-Anonta/Mon.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Mon-Anonta/Mon.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/Mon-Anonta/Mon.km2",
       "size": 4227,
       "sha256": "4c1bbc48525e01efbb65c4f6b1a6f4bf6f8b7905760ad9b794ab0d02c3adab25",
       "km2_version": "1.4",
@@ -286,7 +286,7 @@
       "author": "Khun Htetz Naing",
       "official": false,
       "file": "PaOh/PaOStandard.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/PaOh/PaOStandard.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/PaOh/PaOStandard.km2",
       "size": 4628,
       "sha256": "13b67e3412c37915f025268f1cf7b29a0d749802a5480a3cd42d35a4d888fb34",
       "km2_version": "1.5",
@@ -303,7 +303,7 @@
       "author": "kokoye2007",
       "official": false,
       "file": "Karen/SGaw-Kawthoolei_ksw/SGaw-Kawthoolei_ksw.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Karen/SGaw-Kawthoolei_ksw/SGaw-Kawthoolei_ksw.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/Karen/SGaw-Kawthoolei_ksw/SGaw-Kawthoolei_ksw.km2",
       "size": 4491,
       "sha256": "6fe853c9cba3c0c474de2a8482a726bc71466345fd911ef3563a8af52d00807c",
       "km2_version": "1.5",
@@ -320,7 +320,7 @@
       "author": "kokoye2007",
       "official": false,
       "file": "Karen/Eastern-Pwo_kjp/Eastern-Pwo_kjp.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Karen/Eastern-Pwo_kjp/Eastern-Pwo_kjp.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/Karen/Eastern-Pwo_kjp/Eastern-Pwo_kjp.km2",
       "size": 6135,
       "sha256": "4ec80951265ac3a49221431a3fc5c13534dad203141194f55bc6ab04efa68778",
       "km2_version": "1.5",
@@ -337,7 +337,7 @@
       "author": "kokoye2007",
       "official": false,
       "file": "Karen/Western-Pwo_pwo/Western-Pwo_pwo.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Karen/Western-Pwo_pwo/Western-Pwo_pwo.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/Karen/Western-Pwo_pwo/Western-Pwo_pwo.km2",
       "size": 5026,
       "sha256": "3d73ddbbac3040488d12aab83677617de8b755bc7004fb112af9177eba00d8b1",
       "km2_version": "1.5",
@@ -351,10 +351,10 @@
       "languages": [
         "km"
       ],
-      "author": "Thant Thet Khin Zaw",
+      "author": "TTKZ",
       "official": false,
       "file": "Khmer-NiDA/Khmer-NiDA.km2",
-      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Khmer-NiDA/Khmer-NiDA.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/abcf9c900d1645a89861067bd33383851a66935e/Khmer-NiDA/Khmer-NiDA.km2",
       "size": 1786,
       "sha256": "e874568442470937b674d5ce161585fef8df3e56834d8c62bcb6490934f41af8",
       "km2_version": "1.5"
