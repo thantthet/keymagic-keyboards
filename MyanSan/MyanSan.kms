@@ -87,7 +87,7 @@ $wDiaU = u103D
 $hDiaK = 'S' 
 $hDiaU = u103E
                 
-$filler = u200A   
+$filler = u200C   
 
 $vowelEK = 'a'
 $vowelEU = u1031
