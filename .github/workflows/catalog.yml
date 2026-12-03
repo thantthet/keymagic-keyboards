@@ -1,0 +1,58 @@
+name: Keyboard catalog
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - '**.km2'
+      - 'catalog.yml'
+      - 'tools/build_catalog.py'
+      - '.github/workflows/catalog.yml'
+  pull_request:
+    paths:
+      - '**.km2'
+      - 'catalog.yml'
+      - 'tools/build_catalog.py'
+  workflow_dispatch:
+
+concurrency:
+  group: catalog-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install PyYAML
+        run: pip install pyyaml
+
+      # Pull requests: check that every listed keyboard is valid, nothing more.
+      - name: Check the catalog
+        if: github.event_name == 'pull_request'
+        run: python3 tools/build_catalog.py --commit "${{ github.event.pull_request.head.sha }}" --output /tmp/catalog.json
+
+      # master: rebuild catalog.json with links pinned to this commit and commit it.
+      - name: Build catalog.json
+        if: github.event_name != 'pull_request'
+        run: python3 tools/build_catalog.py --commit "${{ github.sha }}"
+
+      - name: Commit catalog.json
+        if: github.event_name != 'pull_request'
+        run: |
+          if git diff --quiet -- catalog.json; then
+            echo "catalog.json is up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json
+          git commit -m "Update catalog.json"
+          git push

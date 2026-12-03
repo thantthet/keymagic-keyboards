@@ -1,0 +1,363 @@
+{
+  "format": 1,
+  "commit": "ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385",
+  "languages": {
+    "my": {
+      "en": "Burmese",
+      "my": "မြန်မာ"
+    },
+    "shn": {
+      "en": "Shan",
+      "my": "ရှမ်း"
+    },
+    "mnw": {
+      "en": "Mon",
+      "my": "မွန်"
+    },
+    "blk": {
+      "en": "Pa'O",
+      "my": "ပအိုဝ်း"
+    },
+    "km": {
+      "en": "Khmer",
+      "my": "ခမာ"
+    },
+    "ksw": {
+      "en": "S'gaw Karen",
+      "my": "စကော ကရင်"
+    },
+    "kjp": {
+      "en": "Eastern Pwo Karen",
+      "my": "အရှေ့ ပိုး ကရင်"
+    },
+    "pwo": {
+      "en": "Western Pwo Karen",
+      "my": "အနောက် ပိုး ကရင်"
+    },
+    "pi": {
+      "en": "Pali and Sanskrit",
+      "my": "ပါဠိ နှင့် သက္ကတ"
+    }
+  },
+  "keyboards": [
+    {
+      "id": "pyidaungsu-mm",
+      "name": "Pyidaungsu MM",
+      "description": "Burmese Layout",
+      "font": "Pyidaungsu, Myanmar3",
+      "languages": [
+        "my"
+      ],
+      "author": "Myanmar Computer Federation (MCF)",
+      "official": false,
+      "file": "Pyidaungsu/Pyidaungsu MM.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Pyidaungsu/Pyidaungsu%20MM.km2",
+      "size": 6120,
+      "sha256": "f51730f2923a5bdfbdebbba402253fe82db2754bec539f60595caab7ef8a28ec",
+      "km2_version": "1.4",
+      "icon": "data:image/png;base64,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"
+    },
+    {
+      "id": "myansan",
+      "name": "မြန်စံ (Smart)",
+      "description": "Converted into KeyMagic Layout from Official Myanmar3 Keyman Layout | by Thant Thet Khin Zaw",
+      "font": "Myanmar3",
+      "languages": [
+        "my"
+      ],
+      "author": "Thant Thet Khin Zaw",
+      "official": false,
+      "file": "MyanSan/MyanSan.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/MyanSan/MyanSan.km2",
+      "size": 2892,
+      "sha256": "d493752a2939109f48030ab7e450d16b393ba89a8a770d39447094f3c4751c6e",
+      "km2_version": "1.5",
+      "icon": "data:image/bmp;base64,Qk32AAAAAAAAAHYAAAAoAAAAEAAAABAAAAABAAQAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAgAAAAICAAIAAAACAAIAAgIAAAICAgADAwMAAAAD/AAD/AAAA//8A/wAAAP8A/wD//wAA////AP////////////////////////////////////gAj///////8AAP///////3CA////////gAf///////////////8IgIgAj///93/3f/gP///wj/gP/wj///gIgAj4D////4AIgwCP//////////////////////////////////"
+    },
+    {
+      "id": "zawcode",
+      "name": "ဇော်ကုဒ်",
+      "description": "A Unicode Keyboard Layout that can be type the same sequence just like normal ZawGyi layout but the output is Unicode.",
+      "font": "TharLon",
+      "languages": [
+        "my"
+      ],
+      "author": "Thant Thet Khin Zaw",
+      "official": true,
+      "file": "ZawCode/ZawCode.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/ZawCode/ZawCode.km2",
+      "size": 24323,
+      "sha256": "08104c9d322c9e2e721ad9cea12d3845979c3c1a1314c41c759a6e74ed821e0e",
+      "km2_version": "1.5",
+      "icon": "data:image/png;base64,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"
+    },
+    {
+      "id": "myanmar3",
+      "name": "Myanmar3",
+      "description": "Converted into KeyMagic Layout from Offical Myanmar3 Keyman Layout | by Thant Thet Khin Zaw",
+      "font": "Myanmar3",
+      "languages": [
+        "my"
+      ],
+      "author": "Thant Thet Khin Zaw",
+      "official": false,
+      "file": "Myanmar3/Myanmar3.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Myanmar3/Myanmar3.km2",
+      "size": 2184,
+      "sha256": "3b6b226ac1b4296e2adcef9bb1341a4b410a3efb73f50e1eb5a227cb5227dd73",
+      "km2_version": "1.5",
+      "icon": "data:image/bmp;base64,Qk32AAAAAAAAAHYAAAAoAAAAEAAAABAAAAABAAQAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAgAAAAICAAIAAAACAAIAAgIAAAICAgADAwMAAAAD/AAD/AAAA//8A/wAAAP8A/wD//wAA////AP////////////////////////////////////gAj///////8AAP///////3CA////////gAf///////////////8IgIgAj///93/3f/gP///wj/gP/wj///gIgAj4D////4AIgwCP//////////////////////////////////"
+    },
+    {
+      "id": "parabaik",
+      "name": "Parabaik",
+      "description": "Converted into KeyMagic Layout from Offical Parabaik Keyman Layout | by Thant Thet Khin Zaw",
+      "font": "Myanmar3",
+      "languages": [
+        "my"
+      ],
+      "author": "Thant Thet Khin Zaw",
+      "official": false,
+      "file": "Parabaik/Parabaik.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Parabaik/Parabaik.km2",
+      "size": 4871,
+      "sha256": "3d628fa4f50df559ed1d460d950e8166078c0bafaf06b8c28f1cc194dddb4804",
+      "km2_version": "1.5",
+      "icon": "data:image/bmp;base64,Qk02AwAAAAAAADYAAAAoAAAAEAAAAPD///8BABgAAAAAAAAAAAATCwAAEwsAAAAAAAAAAAAA////////////////////////////////////////////////////////////////////////////////////////////////////BwD7BwD7////////////////////////////////////////////////////BwD7////////BwD7////////////////////////////////////////////////BwD7BwD7BwD7BwD7////////////////////////////////////////////////BwD7////////BwD7////////////////////////////////////////////////////BwD7BwD7////////////////////////////BwD7BwD7BwD7BwD7////BwD7BwD7BwD7BwD7////////BwD7BwD7////////BwD7BwD7////////BwD7BwD7BwD7////////BwD7BwD7////BwD7BwD7////////BwD7////////////////BwD7////////////////BwD7////////////////////BwD7////////////////BwD7////////////////BwD7////////////////////BwD7////////////////BwD7////////////BwD7BwD7////BwD7BwD7////////////BwD7////////BwD7////////BwD7BwD7BwD7////////BwD7BwD7/////////////////////////////////////////////////////////////////////////wAA/wAA/////wAA/wAA/////wAA/wAA/////wAA/wAA/////wAA/wAA/////////wAA/wAA/////wAA/wAA/////wAA/wAA/////wAA/wAA/////wAA/wAA////////////////////////////////////////////////////////////////////"
+    },
+    {
+      "id": "zawgyi-l",
+      "name": "ZawGyi",
+      "description": "ZawgyiL Layout | Thant Thet Khin Zaw",
+      "font": "Zawgyi-One",
+      "languages": [
+        "my"
+      ],
+      "author": "Thant Thet Khin Zaw",
+      "official": false,
+      "file": "Zawgyi/Zawgyi L.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Zawgyi/Zawgyi%20L.km2",
+      "size": 8436,
+      "sha256": "4f67c66fccecc2597269e068f964d633bc2bc173621b537d8db8d7e135d951e3",
+      "km2_version": "1.5",
+      "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAFo9M/3AAAC7mlDQ1BJQ0MgUHJvZmlsZQAAeAGFVM9rE0EU/jZuqdAiCFprDrJ4kCJJWatoRdQ2/RFiawzbH7ZFkGQzSdZuNuvuJrWliOTi0SreRe2hB/+AHnrwZC9KhVpFKN6rKGKhFy3xzW5MtqXqwM5+8943731vdt8ADXLSNPWABOQNx1KiEWlsfEJq/IgAjqIJQTQlVdvsTiQGQYNz+Xvn2HoPgVtWw3v7d7J3rZrStpoHhP1A4Eea2Sqw7xdxClkSAog836Epx3QI3+PY8uyPOU55eMG1Dys9xFkifEA1Lc5/TbhTzSXTQINIOJT1cVI+nNeLlNcdB2luZsbIEL1PkKa7zO6rYqGcTvYOkL2d9H5Os94+wiHCCxmtP0a4jZ71jNU/4mHhpObEhj0cGDX0+GAVtxqp+DXCFF8QTSeiVHHZLg3xmK79VvJKgnCQOMpkYYBzWkhP10xu+LqHBX0m1xOv4ndWUeF5jxNn3tTd70XaAq8wDh0MGgyaDUhQEEUEYZiwUECGPBoxNLJyPyOrBhuTezJ1JGq7dGJEsUF7Ntw9t1Gk3Tz+KCJxlEO1CJL8Qf4qr8lP5Xn5y1yw2Fb3lK2bmrry4DvF5Zm5Gh7X08jjc01efJXUdpNXR5aseXq8muwaP+xXlzHmgjWPxHOw+/EtX5XMlymMFMXjVfPqS4R1WjE3359sfzs94i7PLrXWc62JizdWm5dn/WpI++6qvJPmVflPXvXx/GfNxGPiKTEmdornIYmXxS7xkthLqwviYG3HCJ2VhinSbZH6JNVgYJq89S9dP1t4vUZ/DPVRlBnM0lSJ93/CKmQ0nbkOb/qP28f8F+T3iuefKAIvbODImbptU3HvEKFlpW5zrgIXv9F98LZua6N+OPwEWDyrFq1SNZ8gvAEcdod6HugpmNOWls05Uocsn5O66cpiUsxQ20NSUtcl12VLFrOZVWLpdtiZ0x1uHKE5QvfEp0plk/qv8RGw/bBS+fmsUtl+ThrWgZf6b8C8/UXAeIuJAAAACXBIWXMAAAsTAAALEwEAmpwYAAACwElEQVQ4EV1TzWsTQRSf/cpms5vvpibZNEnTGoKmjaUIClKKIOilf4OneqwnLyIU9KTi2XrQUxW0HhWRUtGTQlttIYlJNgFbTfoRYyxtk2aTjPPGTi0OzM57v/eb37z3ZpZ7jpAQSqX8aBEhaVOWMcIYUwfVEbER4jlACsHgGF+vP0ay/IpSKOhw5GBFQDM0bR4cmBwBxJKi/DDD4ZFlrLVQ+nQsbNjUTcbgm03ON7C3ewKxwSJ5h6MKdtbjeZaODFzM6vp58HmODCB3NG2i6HA8kRqNs9JOTcFkA+I4HrIQYGb1CN1RkyT8JR7X35FkQIGmxhwAMp6eR7CyeWQYbvfDdCx2AdQgOE3qA5uDLomxWL9195eVb7SfViKRK579/ZS32VwIlMvNfwqq2iqK4nbe672dc7nuo8lJCZR4qGAlGh2pJpM9/na7h5S10FXkGp6ZMSEmwsderb5Wt6uWn8Q2BeGktbL5AHA6QMbweF/CmukNXjI0dQNsNukRB5p6izRFNO3KChKFG2AzAUporK0VAMDlumS6bB+WEKLdBYzeOBhkl0B0O9ne3jtSuz0+OzU1dnluLmk7aCeJX23xuJwqFtPkaNIeyifXgLs0F9bpj8ODoYLTkTeczruL8XiipNhwwW5/z/LN6Po5Ev+0FNavTY+Pu6gWCx5fv4ZCw0WrUiuTrL+TJCsWGZNX921d03AmELhOuSx7dvrq0JA773J/XrdacVGR6yWe62wRgbxdLc0nEt7jB5AaaOmA0SZBSS2LpcvhbmtfUW8unZkIbEWiwd+aNtu/d9Af3qjcAw4d9Ake9gEAprza13c15/O9XYzFwkdYNJowFMU0FFtheXDER/HDx8Y4oHGUDgPhAYKdRj5/XnO/MQKB0b8+sjAOW0Xyc0MZHVBiY5QkBrbkMv1dgc/tcFwW/FP/8V6Qq/8DNEm/L4cHUNMAAAAASUVORK5CYII="
+    },
+    {
+      "id": "ayar-phonetic",
+      "name": "Ayar Phonetic",
+      "description": "Created using kEditor",
+      "font": "",
+      "languages": [
+        "my"
+      ],
+      "author": "Ayar",
+      "official": false,
+      "file": "Ayar/Ayar-Phonetic.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Ayar/Ayar-Phonetic.km2",
+      "size": 3948,
+      "sha256": "d77ac289975c0fee82fcba5b18e5aea5ac92f4f61222df0c33c8d4d251d80ef8",
+      "km2_version": "1.4"
+    },
+    {
+      "id": "mywin",
+      "name": "my-Win",
+      "description": "",
+      "font": "",
+      "languages": [
+        "my"
+      ],
+      "author": "myWin",
+      "official": false,
+      "file": "myWin/myWin.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/myWin/myWin.km2",
+      "size": 7338,
+      "sha256": "c0fafaf4d3e3b35ce4a0288cbd27b9a82261111aaef97ffe580ce05a0a5bc6b3",
+      "km2_version": "1.4",
+      "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNSBNYWNpbnRvc2giIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6MjA0NDg0ODI0QkRBMTFFMDlEQkNCMjhGREYyMjAzNEYiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MjA0NDg0ODM0QkRBMTFFMDlEQkNCMjhGREYyMjAzNEYiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDpCNkVCQThCMTRCRDkxMUUwOURCQ0IyOEZERjIyMDM0RiIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDpCNkVCQThCMjRCRDkxMUUwOURCQ0IyOEZERjIyMDM0RiIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PkNjtvUAAALESURBVHjaFJJNSFRRFMfPfe++j/HNc6Zx1Bl1QpGcNEtqkmiRLgLBhSVp2KYQIlq0q3Z9bNqF21xGkOQmkYLKKAYCi0wZBAfNDyqLHAcdnZwZve/jvtuZszvc/7nn/H/nkMZK4bpc9mxCCAOdc5DVrCErKlNkS1FAVyQoekAobBo2AEiO43qeh2pZlikFlGDYtq2qqg22TMDxIFABOdf2+1VJkkg7EagIiKIAkSOmJAEoeRBbmrtvauuRtsfXLl+p88c21sX9kQvMY5QQQJHsyhy4KNcCKYfkclcI0dvbm0qlnk0/r6psF6LPJ/uo7YEi4I/fh+pKBp68kQ3O4JC6r9bQmqLhdGrm++/SyNrfDhdkjYMkA/4MlgWOAw53HcdBNfpRFCWTySSTya6urkAgYPrNoARokLRWeIyxnHGgG3ZM+uw4bFdxsAD2jvlcqNbmGxsbZwu1e1shXylqO67EOceRDcOIRiOxWCwcDuPf2AfN4FM0GsXiYDCI3DwPTD8lHVCm++R2f0NDgxbt3NlV5+Z+vXuTtCx3YGAgcaaeqhYtFWdnZx+9frq9AxTh1Nfo8Xh8YmLi08J4/Gj38PDdV5NTTU3NiURibGwkvThz7sRx7JzdAVMHGgkthqtqV82W8eU9O7OykrGvXprsbCeML3Hv29ulW7Zz48fXPSQR1Es4npTbyeXzecz7+/upTAf7DiP+bDZbLBZx2T09PZh2d3cPDQ3hmhEPOQXCAzh/dnrwYjFirFFKH47enE8veErpSJv/wfUvyHTLOjz1/tCLl60csZ4Ega7rjNH6mg+JloN0Or2w9VGt8O3zHFE324J3EMZyxr+6dppq9xgD0qwy7GVZSJZ6zj/EZ0nVeCyW/BP5VvIG1wIubVQFgmw7V75WjBIrmSZlTKA6FAqV7w9A13X0gBfgctA0rVAoKFTRVO2/AAMAmstMKCy/s14AAAAASUVORK5CYII="
+    },
+    {
+      "id": "myancode-san",
+      "name": "မြန်ကုဒ် သက္ကတ",
+      "description": "A Custom Unicode Keyboard Layout Support Sanskrit | Pn Daza",
+      "font": "Padauk",
+      "languages": [
+        "my",
+        "pi"
+      ],
+      "author": "Pn Daza",
+      "official": false,
+      "file": "MyanCode-San/MyanCode-San.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/MyanCode-San/MyanCode-San.km2",
+      "size": 5001,
+      "sha256": "e7e87f67f2fe6a168f72f6da3c3fdba7326d19bcccb7f97eb2eb57d9afbbf6b8",
+      "km2_version": "1.5",
+      "icon": "data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAQAABMLAAATCwAAAAAAAAAAAAAAAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8QEBD/Y2Nj/5qamv+Wlpb/VFRU/woKCv82Njb/iYmJ/5ycnP9paWn/FBQU/wAAAP8AAAD/AAAA/wAAAP8FBQX/lpaW//b29v/R0dH/2tra//Ly8v+srKz/4+Pj/+Li4v/Ozs7/8vLy/6urq/8UFBT/AAAA/wAAAP8AAAD/BgYG/4KCgv9tbW3/ERER/xkZGf+fn5///////8DAwP8oKCj/DAwM/2FhYf/x8fH/bGxs/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/Ozs7//Ly8v9lZWX/AAAA/wAAAP8ODg7/ysrK/6Wlpf8BAQH/AAAA/wAAAP8CAgL/MTEx/x0dHf8AAAD/AAAA/01NTf/u7u7/RkZG/wAAAP8AAAD/Hx8f/9ra2v+VlZX/AAAA/wAAAP8AAAD/CQkJ/7e3t//MzMz/ZmZm/2xsbP/W1tb/wcHB/xkZGf8/Pz//YWFh/7a2tv/s7Oz/RUVF/wAAAP8AAAD/AAAA/wAAAP9CQkL/w8PD/+zs7P/r6+v/tbW1/y8vL/8VFRX/w8PD//Dw8P/V1dX/YGBg/wMDA/8AAAD/AAAA/wAAAP8AAAD/AAAA/xAQEP8tLS3/Kysr/wwMDP8AAAD/AgIC/yMjI/8xMTH/GBgY/wEBAf8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "id": "shan-standard-2025",
+      "name": "Shan Standard 2025",
+      "description": "Shan Standard Keyboard By SIIT",
+      "font": "Padauk",
+      "languages": [
+        "shn"
+      ],
+      "author": "SIIT",
+      "official": false,
+      "file": "Ours/Shan Standard 2025.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Ours/Shan%20Standard%202025.km2",
+      "size": 8912,
+      "sha256": "2f060da3e79ec201f53577caefa1351fdf3124e288a57d90e34334c97e3d1e48",
+      "km2_version": "1.5"
+    },
+    {
+      "id": "ou-shan-2025",
+      "name": "Ours-Unicode-Shan 2025",
+      "description": "A Unicode Keyboard Layout that can be type the same as normal  Shan Unicode. | Ours-Uni-Team",
+      "font": "Ours-Unicode",
+      "languages": [
+        "shn"
+      ],
+      "author": "Ours Uni Team",
+      "official": false,
+      "file": "Ours/OU-Shan 2025.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Ours/OU-Shan%202025.km2",
+      "size": 8984,
+      "sha256": "84af269e4c342c67370518793251d2771a753b76d143eb07add19fb36cdcae86",
+      "km2_version": "1.5"
+    },
+    {
+      "id": "panglongshan",
+      "name": "ပင်လုံရှမ်း",
+      "description": "A Shan Keyboard Layout to use with Unicode | Sai Sai & Thant Thet Khin Zaw",
+      "font": "TharLon",
+      "languages": [
+        "shn"
+      ],
+      "author": "Sai Sai and Thant Thet Khin Zaw",
+      "official": false,
+      "file": "PangLong/PangLongShan.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/PangLong/PangLongShan.km2",
+      "size": 5968,
+      "sha256": "55c3bd8787f30b61f26039d200b47dbba8f64bc64a5528d5ee37f614a95b198d",
+      "km2_version": "1.5",
+      "icon": "data:image/bmp;base64,Qk04AgAAAAAAADYAAAAoAAAAEAAAABAAAAABABAAAAAAAAICAAASCwAAEgsAAAAAAAAAAAAAsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6UBPpfjTiwDrAOsA6wDvpf/3//f/9/VwWwDrAOsA6wDpQE+l+NOLAOsA6wDrAO+l/tXbAOsA6wDrAOsA6wDrAOlAT/X/9//38Uf7AOsA76X+1dsA6wDrAOsA6wDrAOsA6UBPpfjTiwDh87kG6wDvpf7V2wDrAOsA6wDrAOsA6wDpQE+l+NOLAO+gUUf7AO+l/tXbAOsA6wDrAOsA6wDrAOlAT6X404sA4fO5BusA76X+1dsA6wDrAOsA6wDrAOsA6UBP9f/3//f3d/jSSwDvpf7V2wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA6wDrAOsA4AAA=="
+    },
+    {
+      "id": "zawgyi-tai",
+      "name": "Zawgyi Tai",
+      "description": "Zawgyi Tai mini unicode that can type shan text",
+      "font": "Zawgyi Tai",
+      "languages": [
+        "shn"
+      ],
+      "author": "Zawgyi Tai",
+      "official": false,
+      "file": "ZawgyiTai/ZawGyi Tai.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/ZawgyiTai/ZawGyi%20Tai.km2",
+      "size": 1869,
+      "sha256": "b888e447591b93857f1fe4bc2a822a89405bb8716c37b0e5e0283330dd4fe898",
+      "km2_version": "1.5"
+    },
+    {
+      "id": "mon",
+      "name": "Mon Anonta",
+      "description": "Mon keyboard layout converted keymagic by Tala Chan Contact talachanmon@gmail.com",
+      "font": "Yunghkio",
+      "languages": [
+        "mnw"
+      ],
+      "author": "Tala Chan",
+      "official": false,
+      "file": "Mon-Anonta/Mon.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Mon-Anonta/Mon.km2",
+      "size": 4227,
+      "sha256": "4c1bbc48525e01efbb65c4f6b1a6f4bf6f8b7905760ad9b794ab0d02c3adab25",
+      "km2_version": "1.4",
+      "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAAKCAYAAABSfLWiAAAACXBIWXMAAC4jAAAuIwF4pT92AAABDklEQVQoFXWRPW4CMRBGx03arJQL0NCGPcIeYY9gpaTiCIgm19iGDikcYVMmRURFvaKgBkqKLO+zHcBALL2dH48/j2etN2uggqLve8swm5PfwDd8wAzu6oykB44HpthBEDIr8Q8p3yWrui94hxpK1Tp9zLna6Aie4RM8vMErdFAm+4sdwgsc4QkWl/bjzTskJSvbJl/xI/TMLZQXEcpIVDcH1sSrq5z8H9B8xhDmk4tEoYbNv5t1SLE6U26SDV71EGfCw87LuQK/hRHsqSqYmXIT8LCEHXSgfBOU7tTz+Qyyff29+GeWWK+9xyJqMwp1WBVXQSgKeOJp2P/3OfR3Xs5V+DWofS3ZlptXIUqfE4w9HOb+x98RAAAAAElFTkSuQmCC"
+    },
+    {
+      "id": "paostandard",
+      "name": "Pa'O (ပအိုဝ်ႏ)",
+      "description": "The standard Pa'O Keyboard layout | by Khun Htetz Naing",
+      "font": "Myanmar3",
+      "languages": [
+        "blk"
+      ],
+      "author": "Khun Htetz Naing",
+      "official": false,
+      "file": "PaOh/PaOStandard.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/PaOh/PaOStandard.km2",
+      "size": 4628,
+      "sha256": "13b67e3412c37915f025268f1cf7b29a0d749802a5480a3cd42d35a4d888fb34",
+      "km2_version": "1.5",
+      "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAASCAIAAAC1qksFAAAACXBIWXMAAAsTAAALEwEAmpwYAAAF1GlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgOS4xLWMwMDIgNzkuYTZhNjM5NjhhLCAyMDI0LzAzLzA2LTExOjUyOjA1ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgMjUuMTEgKE1hY2ludG9zaCkiIHhtcDpDcmVhdGVEYXRlPSIyMDI1LTA4LTAyVDE4OjEzOjI4KzA2OjMwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyNS0wOC0wM1QxNDoxNzoxOSswNjozMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAyNS0wOC0wM1QxNDoxNzoxOSswNjozMCIgZGM6Zm9ybWF0PSJpbWFnZS9wbmciIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6ZjhiN2U1NjEtNGMxNC00Y2FlLTliOTItMWE0OWQxNWE5NmIxIiB4bXBNTTpEb2N1bWVudElEPSJhZG9iZTpkb2NpZDpwaG90b3Nob3A6Y2ViZjdmN2QtN2NhZS1hZjQzLTgxYWUtYmMxNjAwODczNzI4IiB4bXBNTTpPcmlnaW5hbERvY3VtZW50SUQ9InhtcC5kaWQ6NDhhNGU5ZTQtMjllMC00MzUxLWI2YTctZTljYWM2Nzg2NDVkIj4gPHhtcE1NOkhpc3Rvcnk+IDxyZGY6U2VxPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0iY3JlYXRlZCIgc3RFdnQ6aW5zdGFuY2VJRD0ieG1wLmlpZDo0OGE0ZTllNC0yOWUwLTQzNTEtYjZhNy1lOWNhYzY3ODY0NWQiIHN0RXZ0OndoZW49IjIwMjUtMDgtMDJUMTg6MTM6MjgrMDY6MzAiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkFkb2JlIFBob3Rvc2hvcCAyNS4xMSAoTWFjaW50b3NoKSIvPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0ic2F2ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6ZjhiN2U1NjEtNGMxNC00Y2FlLTliOTItMWE0OWQxNWE5NmIxIiBzdEV2dDp3aGVuPSIyMDI1LTA4LTAzVDE0OjE3OjE5KzA2OjMwIiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJBZG9iZSBQaG90b3Nob3AgMjUuMTEgKE1hY2ludG9zaCkiIHN0RXZ0OmNoYW5nZWQ9Ii8iLz4gPC9yZGY6U2VxPiA8L3htcE1NOkhpc3Rvcnk+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+S7RuNQAAASdJREFUOI1j0BDLR0Oa4gWqQrlqwrma4ijisqIleuI5V1QUnqpJ3FKVJRIxYLFAtECeJ1NZIEdLvIDKFuhKFklzpDMwONcVrwhx62Vg8FIRytWWLKSaBZLcqSGuvXU1Kz5/+n7q6J3qqmUmquXyfJlUs0CWN0NTrmD/9iv/waC9ap0MX5qyUA7VLNCWKGRgCKgpXH7n5osnD99aalaJMCZqwmKCOpGsJJSdHjVTki3VVqc21n+SJGcqpZGsKVKIjHTFisUZUlT4cqVZ0mVYM/TES+BScsJl+qJ5t5Tk36iIP1CWIRIxABMlkUhWpFRfLPe6ssJLVYm7KrJEIgamZCuikTVzshVPihlviinxiIEhx4REZMGQYwkmiUMMGea0RaMWjFpAMQIAWB/H6wm8UxkAAAAASUVORK5CYII="
+    },
+    {
+      "id": "sgaw-kawthoolei-ksw",
+      "name": "SGaw Karen (Kawthoolei)",
+      "description": "SGaw Karen Kawthoolei keyboard layout with smart shortcuts and ligatures",
+      "font": "",
+      "languages": [
+        "ksw"
+      ],
+      "author": "kokoye2007",
+      "official": false,
+      "file": "Karen/SGaw-Kawthoolei_ksw/SGaw-Kawthoolei_ksw.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Karen/SGaw-Kawthoolei_ksw/SGaw-Kawthoolei_ksw.km2",
+      "size": 4491,
+      "sha256": "6fe853c9cba3c0c474de2a8482a726bc71466345fd911ef3563a8af52d00807c",
+      "km2_version": "1.5",
+      "icon": "data:image/jpeg;base64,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"
+    },
+    {
+      "id": "eastern-pwo-kjp",
+      "name": "Eastern Pwo Karen",
+      "description": "Eastern Pwo Karen keyboard layout with smart shortcuts",
+      "font": "",
+      "languages": [
+        "kjp"
+      ],
+      "author": "kokoye2007",
+      "official": false,
+      "file": "Karen/Eastern-Pwo_kjp/Eastern-Pwo_kjp.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Karen/Eastern-Pwo_kjp/Eastern-Pwo_kjp.km2",
+      "size": 6135,
+      "sha256": "4ec80951265ac3a49221431a3fc5c13534dad203141194f55bc6ab04efa68778",
+      "km2_version": "1.5",
+      "icon": "data:image/jpeg;base64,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"
+    },
+    {
+      "id": "western-pwo-pwo",
+      "name": "Western Pwo Karen",
+      "description": "Western Pwo Karen keyboard layout with smart shortcuts",
+      "font": "",
+      "languages": [
+        "pwo"
+      ],
+      "author": "kokoye2007",
+      "official": false,
+      "file": "Karen/Western-Pwo_pwo/Western-Pwo_pwo.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Karen/Western-Pwo_pwo/Western-Pwo_pwo.km2",
+      "size": 5026,
+      "sha256": "3d73ddbbac3040488d12aab83677617de8b755bc7004fb112af9177eba00d8b1",
+      "km2_version": "1.5",
+      "icon": "data:image/jpeg;base64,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"
+    },
+    {
+      "id": "khmer-nida",
+      "name": "Khmer NiDA",
+      "description": "create by TTKZ",
+      "font": "",
+      "languages": [
+        "km"
+      ],
+      "author": "Thant Thet Khin Zaw",
+      "official": false,
+      "file": "Khmer-NiDA/Khmer-NiDA.km2",
+      "url": "https://raw.githubusercontent.com/thantthet/keymagic-keyboards/ad2d232e889b1ce7de3dd8d982a4a1a4d37b8385/Khmer-NiDA/Khmer-NiDA.km2",
+      "size": 1786,
+      "sha256": "e874568442470937b674d5ce161585fef8df3e56834d8c62bcb6490934f41af8",
+      "km2_version": "1.5"
+    }
+  ]
+}

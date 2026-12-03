@@ -24,7 +24,8 @@ Collection of KeyMagic Keyboard Layouts
 1. Fork<sup>[how-to][2]</sup> this repository and clone the forked repository to your computer.
 2. Create new directory with keyboard name in cloned repository
 3. Make git commit for new keyboard files.
-3. Create a new [Pull Request][1] <sup>[how-to][3]</sup> to submit a new keyboard.
+4. Add the keyboard to [catalog.yml](catalog.yml) so KeyMagic lists it. A check runs on your pull request; after merging, `catalog.json` is rebuilt automatically.
+5. Create a new [Pull Request][1] <sup>[how-to][3]</sup> to submit a new keyboard.
 
 [1]: https://github.com/thantthet/keymagic-keyboards/pulls
 [2]: https://help.github.com/en/articles/fork-a-repo#fork-an-example-repository

@@ -1,0 +1,171 @@
+# Keyboards that KeyMagic offers in its keyboard browser.
+#
+# Name, description, font and icon come from each .km2 file. This file only
+# adds what a .km2 can't say: which files to list, their languages, who made
+# them, and whether the KeyMagic project maintains them.
+#
+# After editing, CI rebuilds catalog.json. To check locally, run:
+#   python3 tools/build_catalog.py
+#
+# Fields
+#   file       path to the .km2, relative to the repository root
+#   languages  language codes from the list below
+#   author     who made the keyboard, if known
+#   official   true if the KeyMagic project maintains it (only ZawCode today)
+#   listed     false to keep it out of the app (default true)
+#   name       optional: overrides the name inside the .km2
+#   id         optional: the keyboard's id in the app (default: the file name);
+#              never change it once published, or installed copies lose track
+
+languages:
+  my: { en: Burmese, my: မြန်မာ }
+  shn: { en: Shan, my: ရှမ်း }
+  mnw: { en: Mon, my: မွန် }
+  blk: { en: Pa'O, my: ပအိုဝ်း }
+  km: { en: Khmer, my: ခမာ }
+  ksw: { en: S'gaw Karen, my: စကော ကရင် }
+  kjp: { en: Eastern Pwo Karen, my: အရှေ့ ပိုး ကရင် }
+  pwo: { en: Western Pwo Karen, my: အနောက် ပိုး ကရင် }
+  pi: { en: Pali and Sanskrit, my: ပါဠိ နှင့် သက္ကတ }
+
+keyboards:
+  # Burmese
+  - file: Pyidaungsu/Pyidaungsu MM.km2
+    languages: [my]
+    author: Myanmar Computer Federation (MCF)
+    official: false
+
+  - file: MyanSan/MyanSan.km2
+    languages: [my]
+    author: TTKZ
+    official: false
+
+  - file: ZawCode/ZawCode.km2
+    languages: [my]
+    author: TTKZ
+    official: true
+
+  - file: Myanmar3/Myanmar3.km2
+    languages: [my]
+    author: TTKZ
+    official: false
+    name: Myanmar3
+
+  - file: Parabaik/Parabaik.km2
+    languages: [my]
+    author: TTKZ
+    official: false
+
+  - file: Zawgyi/Zawgyi L.km2
+    languages: [my]
+    author: TTKZ
+    official: false
+
+  - file: Ayar/Ayar-Phonetic.km2
+    languages: [my]
+    author: Ayar
+    official: false
+
+  - file: myWin/myWin.km2
+    languages: [my]
+    author: myWin
+    official: false
+    name: my-Win
+
+  - file: MyanCode-San/MyanCode-San.km2
+    languages: [my, pi]
+    author: Pn Daza
+    official: false
+
+  # Shan
+  - file: Ours/Shan Standard 2025.km2
+    languages: [shn]
+    author: SIIT
+    official: false
+
+  - file: Ours/OU-Shan 2025.km2
+    languages: [shn]
+    author: Ours Uni Team
+    official: false
+
+  - file: Ours/shan.km2
+    # Older SIIT Shan keyboard; Shan Standard 2025 replaces it?
+    languages: [shn]
+    author: SIIT (Sai Zom Tai)
+    official: false
+    listed: false
+
+  - file: Ours/OU-Shan.km2
+    # Older version of OU-Shan 2025.
+    languages: [shn]
+    author: Ours Uni Team
+    official: false
+    listed: false
+
+  - file: PangLong/PangLongShan.km2
+    languages: [shn]
+    author: Sai Sai and TTKZ
+    official: false
+
+  - file: ZawgyiTai/ZawGyi Tai.km2
+    languages: [shn]
+    author: Zawgyi Tai
+    official: false
+
+  - file: Yunghkio/Yunghkio SHAN.km2
+    # KM2 1.3: has no name, description or icon inside.
+    languages: [shn]
+    author: Yunghkio
+    official: false
+    name: Yunghkio Shan
+    listed: false
+
+  - file: Yunghkio/yunghkio.km2
+    # KM2 1.3: has no name, description or icon inside.
+    languages: [shn]
+    author: Yunghkio
+    official: false
+    name: Yunghkio
+    listed: false
+
+  # Mon
+  - file: Mon-Anonta/Mon.km2
+    languages: [mnw]
+    author: Tala Chan
+    official: false
+    name: Mon Anonta
+
+  # Pa'O
+  - file: PaOh/PaOStandard.km2
+    languages: [blk]
+    author: Khun Htetz Naing
+    official: false
+
+  - file: PaOh/PaOh.km2
+    # Based on the removed MyanSan Mobile keyboard; PaOStandard may replace it.
+    languages: [blk]
+    author: PaOh
+    official: false
+    listed: false
+
+  # Karen
+  - file: Karen/SGaw-Kawthoolei_ksw/SGaw-Kawthoolei_ksw.km2
+    languages: [ksw]
+    author: kokoye2007
+    official: false
+
+  - file: Karen/Eastern-Pwo_kjp/Eastern-Pwo_kjp.km2
+    languages: [kjp]
+    author: kokoye2007
+    official: false
+
+  - file: Karen/Western-Pwo_pwo/Western-Pwo_pwo.km2
+    languages: [pwo]
+    author: kokoye2007
+    official: false
+
+  # Khmer
+  - file: Khmer-NiDA/Khmer-NiDA.km2
+    languages: [km]
+    author: TTKZ
+    official: false
