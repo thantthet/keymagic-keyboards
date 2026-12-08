@@ -27,7 +27,7 @@ Collection of KeyMagic Keyboard Layouts
 2. Create a new directory named after the keyboard, and put the keyboard files in it.
 3. Add the keyboard to [catalog.yml](catalog.yml) so KeyMagic lists it in Browse Keyboards.
 4. Commit the new files.
-5. Create a new [Pull Request][1] <sup>[how-to][3]</sup> to submit the keyboard. A check runs on your pull request; after it's merged, `catalog.json` is rebuilt automatically.
+5. Create a new [Pull Request][1] <sup>[how-to][3]</sup> to submit the keyboard. A check runs on your pull request; after it's merged, `catalog.json` is rebuilt automatically. Don't include `catalog.json` in your pull request.
 
 ---
 
@@ -60,7 +60,7 @@ KeyMagic ကီးဘုတ်လက်ကွက်များ စုစည်�
 2. ကီးဘုတ်အမည်ဖြင့် directory အသစ်တစ်ခု ဖန်တီးပြီး ကီးဘုတ်ဖိုင်များကို ထိုအထဲတွင် ထည့်ပါ။
 3. KeyMagic က **Browse Keyboards** တွင် စာရင်းပြသနိုင်ရန် [catalog.yml](catalog.yml) ထဲသို့ ကီးဘုတ်ကို ထည့်သွင်းပါ။
 4. ဖိုင်အသစ်များကို Commit လုပ်ပါ။
-5. ကီးဘုတ်ကို တင်သွင်းရန် [Pull Request][1] <sup>[ပြုလုပ်နည်း][3]</sup> အသစ်တစ်ခု ဖန်တီးပါ။ သင့် pull request ပေါ်တွင် စစ်ဆေးမှု (check) တစ်ခု လုပ်ဆောင်မည်ဖြစ်ပြီး merge လုပ်ပြီးနောက် `catalog.json` ကို အလိုအလျောက် ပြန်လည်တည်ဆောက်ပေးပါမည်။
+5. ကီးဘုတ်ကို တင်သွင်းရန် [Pull Request][1] <sup>[ပြုလုပ်နည်း][3]</sup> အသစ်တစ်ခု ဖန်တီးပါ။ သင့် pull request ပေါ်တွင် စစ်ဆေးမှု (check) တစ်ခု လုပ်ဆောင်မည်ဖြစ်ပြီး merge လုပ်ပြီးနောက် `catalog.json` ကို အလိုအလျောက် ပြန်လည်တည်ဆောက်ပေးပါမည်။ သင့် pull request တွင် `catalog.json` ကို မထည့်သွင်းပါနှင့်။
 
 [1]: https://github.com/thantthet/keymagic-keyboards/pulls
 [2]: https://help.github.com/en/articles/fork-a-repo#fork-an-example-repository

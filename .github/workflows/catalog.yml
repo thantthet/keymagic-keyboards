@@ -12,6 +12,7 @@ on:
     paths:
       - '**.km2'
       - 'catalog.yml'
+      - 'catalog.json'
       - 'tools/build_catalog.py'
   workflow_dispatch:
 
@@ -26,6 +27,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # pull requests: compare with where the branch started
 
       - uses: actions/setup-python@v5
         with:
@@ -34,18 +37,29 @@ jobs:
       - name: Install PyYAML
         run: pip install pyyaml
 
+      # Pull requests: catalog.json is built here on master, with links to this repository.
+      # A copy built anywhere else (a fork's own run of this workflow) points at that fork.
+      - name: Leave catalog.json out of pull requests
+        if: github.event_name == 'pull_request'
+        run: |
+          if ! git diff --quiet "${{ github.event.pull_request.base.sha }}...${{ github.event.pull_request.head.sha }}" -- catalog.json; then
+            echo "::error file=catalog.json::Please leave catalog.json out of your pull request: it's rebuilt on master after the keyboards change. To drop it, restore it from master (git checkout upstream/master -- catalog.json) and commit."
+            exit 1
+          fi
+
       # Pull requests: check that every listed keyboard is valid, nothing more.
       - name: Check the catalog
         if: github.event_name == 'pull_request'
         run: python3 tools/build_catalog.py --commit "${{ github.event.pull_request.head.sha }}" --output /tmp/catalog.json
 
-      # master: rebuild catalog.json with links pinned to this commit and commit it.
+      # master: rebuild catalog.json with links pinned to this commit and commit it. Only in this
+      # repository: forks run this workflow too, and their links would point at the fork.
       - name: Build catalog.json
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.repository == 'thantthet/keymagic-keyboards'
         run: python3 tools/build_catalog.py --commit "${{ github.sha }}"
 
       - name: Commit catalog.json
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.repository == 'thantthet/keymagic-keyboards'
         run: |
           if git diff --quiet -- catalog.json; then
             echo "catalog.json is up to date"
