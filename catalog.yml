@@ -129,11 +129,10 @@ keyboards:
     listed: false
 
   # Mon
-  - file: Mon-Anonta/Mon.km2
+  - file: Mon-Anonta/aitmon.km2
     languages: [mnw]
-    author: Tala Chan
+    author: Anonta Mon
     official: false
-    name: Mon Anonta
 
   # Pa'O
   - file: PaOh/PaOStandard.km2
